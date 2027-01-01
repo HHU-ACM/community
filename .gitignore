@@ -1,0 +1,13 @@
+# 依赖目录
+node_modules/
+
+# VitePress 构建与缓存产物
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# 环境变量与系统文件
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
