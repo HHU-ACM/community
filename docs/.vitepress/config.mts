@@ -2,7 +2,8 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "hhacm-forum",
+  base: '/community/',
+  title: "黄淮学院程序设计社论坛",
   description: "A forum.",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
