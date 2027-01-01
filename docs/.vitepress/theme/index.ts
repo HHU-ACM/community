@@ -1,3 +1,4 @@
+import './style.css'
 import DefaultTheme from 'vitepress/theme'
 import Layout from './Layout.vue'
 
