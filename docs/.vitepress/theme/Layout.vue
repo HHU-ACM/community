@@ -2,6 +2,7 @@
 import DefaultTheme from 'vitepress/theme'
 import Giscus from '@giscus/vue'
 import { useData } from 'vitepress'
+import LatestPosts from './components/LatestPosts.vue'
 
 const { Layout } = DefaultTheme
 const { page, isDark } = useData()
@@ -9,6 +10,10 @@ const { page, isDark } = useData()
 
 <template>
   <Layout>
+    <template #home-features-after>
+      <LatestPosts />
+    </template>
+
     <!-- doc-after 插槽：渲染在每篇 Markdown 文档正文的最下方 -->
     <template #doc-after>
       <div style="margin-top: 2rem;">
