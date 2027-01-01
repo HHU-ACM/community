@@ -4,9 +4,16 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  discussion:
+    types: [created, edited, deleted]
+  discussion_comment:
+    types: [created, deleted]
+  schedule:
+    - cron: '0 * * * *'
 
 permissions:
   contents: read
+  discussions: read
   pages: write
   id-token: write
 
@@ -37,6 +44,8 @@ jobs:
 
       - name: Build with VitePress
         run: npm run docs:build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
